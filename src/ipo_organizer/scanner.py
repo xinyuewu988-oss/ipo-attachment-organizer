@@ -34,7 +34,8 @@ def _hash_stream(stream, chunk_size=1024 * 1024):
 
 def _is_link(info):
     attrs = getattr(info, "st_file_attributes", 0)
-    return bool(attrs & getattr(stat, "FILE_ATTRIBUTE_REPARSE_POINT", 0x400))
+    return (stat.S_ISLNK(info.st_mode)
+            or bool(attrs & getattr(stat, "FILE_ATTRIBUTE_REPARSE_POINT", 0x400)))
 
 
 class ProjectScanner:

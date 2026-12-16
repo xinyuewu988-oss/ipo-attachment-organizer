@@ -8,7 +8,7 @@ def test_cli_runs_twice_without_touching_input(tmp_path, capsys):
     root = tmp_path / "项目"
     root.mkdir()
     source = root / "合同.txt"
-    source.write_text("模拟合同")
+    source.write_text("模拟合同", encoding="utf-8")
     original = source.read_bytes()
     output = root / "结果"
 
