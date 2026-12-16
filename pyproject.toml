@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ipo-working-paper-attachment-organizer"
+version = "0.1.0"
+requires-python = ">=3.12"
+license = {file = "LICENSE"}
+dependencies = [
+  "pypdf>=7,<8",
+  "pypdfium2>=5,<6",
+  "openpyxl>=3.1,<4",
+  "python-docx>=1.2,<2",
+  "python-pptx>=1,<2",
+  "Pillow>=13,<14",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=9,<10"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+ipo_organizer = ["file_categories.json", "schema.sql"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

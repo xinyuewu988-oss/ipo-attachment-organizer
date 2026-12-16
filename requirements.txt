@@ -1,0 +1,16 @@
+colorama==0.4.6
+et_xmlfile==2.0.0
+iniconfig==2.3.1
+lxml==6.2.1
+openpyxl==3.1.5
+packaging==26.4
+pillow==13.0.0
+pluggy==1.7.0
+Pygments==2.21.0
+pypdf==7.4.0
+pypdfium2==5.15.2
+pytest==9.2.0
+python-docx==1.2.0
+python-pptx==1.0.2
+typing_extensions==4.16.0
+xlsxwriter==3.3.6

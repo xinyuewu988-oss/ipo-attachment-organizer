@@ -1,0 +1,6 @@
+{
+  "folder_template": "{paper_number} {paper_name}",
+  "filename_template": "{paper_number}-{sequence:02d} {attachment_name}{extension}",
+  "assign_sequence": true,
+  "start_sequence": 1
+}
